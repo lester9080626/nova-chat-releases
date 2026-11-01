@@ -4,6 +4,27 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.4.4] — More Accurate Speech
+
+### Added
+
+- **Speech model choice.** **Settings → Input → Speech model** picks Small, Medium or Large.
+  Bigger models mishear less but take longer to type each phrase.
+- **Custom words.** **Settings → Input → Custom words** lists names and terms that get misheard,
+  so Whisper spells them the way you wrote them.
+
+### Changed
+
+- **Speech is recognized more accurately.** The default speech model is now Small instead of Base
+  (about 190 MB, downloaded the first time), and Whisper weighs several wordings of each phrase
+  instead of taking the first guess.
+- **A microphone's sound is cleaned up.** Rumble and handling noise are filtered out, and quiet
+  phrases are brought up to a usual loudness before they are recognized.
+- **Detect automatically no longer flips language on short phrases.** It only picks from the
+  languages Nova Chat offers, and keeps the last language it was sure of until it is sure of another.
+- **Guesses that are probably noise are no longer typed.** Phrases Whisper was unsure of, or that
+  are only your custom words repeated, are dropped.
+
 ## [1.4.3] — Speech Only Sends on Stop
 
 ### Changed
