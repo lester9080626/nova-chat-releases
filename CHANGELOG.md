@@ -4,6 +4,23 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.4.5] — Clearer, Steadier Speech
+
+### Changed
+
+- **Better pickup for quiet and soft speech.** Soft first syllables get extra pre-roll, quiet
+  speech is gently levelled before detection, and mumbled or unfamiliar words are no longer
+  dropped prematurely.
+- **More natural phrase breaks.** Brief pauses (~0.9 s instead of ~0.45 s) no longer split a
+  sentence mid-thought, and longer speeches can run up to 30 seconds per phrase.
+- **Cleaner multi-channel and surround audio.** Single-channel streams pass straight through
+  without extra copying, silent mic channels no longer attenuate active ones, and 5.1/7.1 system
+  audio focuses on Front L/R/Center so surround effects don't dilute dialogue.
+- **Steadier automatic language detection.** Short phrases (< 1.5 s) keep the current language
+  instead of flipping on low-confidence guesses.
+- **Faster speech recognition on Apple silicon.** Whisper uses Metal GPU acceleration when
+  available, and Mac audio capture handles sample-rate or device changes more reliably.
+
 ## [1.4.4] — More Accurate Speech
 
 ### Added
