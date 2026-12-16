@@ -4,6 +4,26 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.5.0] — Position-Aware Slide Hide/Show & Unified App Icon
+
+### Added
+
+- **Position-aware slide hide and show.** Pressing your Hide/Show shortcut (**⌃ Control** by
+  default) or toggling **Show Chat Window** in the menu bar smoothly slides the chat window off
+  the screen edge matching its current position: **Top** (or **Center / Center** default) slides
+  up off the top edge, **Bottom** slides down off the bottom edge, **Middle Left** slides off the
+  left edge, and **Middle Right** slides off the right edge. Pressing the shortcut again mid-slide
+  reverses smoothly.
+- **Compact pull-back arrow tab.** While hidden, a small inward-pointing arrow tab stays docked
+  flush along that edge so you can click it (even when Click-Through is on) or press your shortcut
+  to slide Nova Chat back into view. It never steals focus and respects **Always on Top** and
+  **Hide from Screen Sharing**.
+
+### Changed
+
+- **Unified Nova Chat app icon.** The macOS app bundle (`.icns`), menu bar icon, and window icon
+  now match the Windows Nova AI icon.
+
 ## [1.4.6] — Live Screen Vision & Smart Speech Turn-Taking
 
 ### Added
