@@ -4,6 +4,25 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.4.6] — Live Screen Vision & Smart Speech Turn-Taking
+
+### Added
+
+- **Live Screen Vision.** Click the new **Eye** button (next to the input box, or beside the
+  microphone in Speech and Speech only modes), press **⌃⌥V**, or choose **See Screen** in the
+  menu bar menu so Nova Chat can see your screen live while you type or listen to speech. Nova
+  Chat's own overlay is excluded from captures, and images stay in memory only.
+- **Live (On-Ask) and Live Watch modes.** **Live (On-Ask)** attaches live screen frames whenever
+  you type or speech is heard (including before & after frames when the screen changes
+  mid-sentence, and optional 1:1 cursor zoom). **Live Watch** also comments proactively when a
+  meaningful change settles on screen.
+- **Vision settings.** **Settings → Vision** picks the mode, capture area (full screen or active
+  window only), image detail, before/after frames, cursor zoom, and Live Watch cooldown. With the
+  local Gemma 4 model, enabling Vision downloads the companion `mmproj` projector automatically.
+- **Smart speech turn-taking.** Mid-sentence pauses merge automatically, standalone filler is
+  skipped, and continuations while a reply is streaming cancel and merge cleanly. Choose
+  **Immediate**, **Balanced**, or **Patient** in **Settings → Input**.
+
 ## [1.4.5] — Clearer, Steadier Speech
 
 ### Changed
