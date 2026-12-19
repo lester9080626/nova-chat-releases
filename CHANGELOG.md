@@ -4,6 +4,13 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.5.1] — Focus Buddy
+
+### Added
+
+- **Focus Buddy.** Optional timed focus blocks (5–90 minutes, default 25) started from the menu bar icon or **⌃⌥F**, with customizable **Distraction apps**, **Gentle**, **Snarky**, or **Drill Sergeant** nudges, great-escape lines, streak tracking, and an end-of-session AI recap posted in a new chat (`Focus session - YYYY-MM-DD`). Off by default under **Settings → Focus** (requires activity tracking consent).
+- **Non-intrusive nudge toast.** Displays nudges near the top of the screen without activating, taking keyboard focus, or capturing mouse clicks, and remains hidden from screen sharing.
+
 ## [1.5.0] — Position-Aware Slide Hide/Show & Unified App Icon
 
 ### Added
