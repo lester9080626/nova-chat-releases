@@ -4,6 +4,36 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.6.0] — Morning Brief, Meeting Notes, Quick Ask & Interview Mode
+
+### Added
+
+- **Morning Brief.** Optional daily check-in (off by default under **Settings → Focus**, default
+  `08:00`) that opens a `Morning Brief - YYYY-MM-DD` chat on the first launch after your brief
+  time with yesterday's activity and focus summary, asks *"What's the one thing you want to get done
+  today?"*, displays `Today: <goal>` in the menu bar menu, and lets you start a 25-minute focus
+  block on it when Focus Buddy is enabled.
+- **Meeting Notes.** **Record meeting** in the menu bar menu records Mac audio in memory only,
+  transcribes on device (with a 3-hour auto-stop and consent reminder), and writes structured notes
+  (**Summary**, **Decisions**, **Action items**, **Open questions**, and **Follow-up email draft**)
+  in a new `Meeting - YYYY-MM-DD HH:MM` chat, with an optional **Save full transcript** setting in
+  **Settings → Input**.
+- **Quick Ask.** Press **⌃⌥Q** in any app to send highlighted text to Nova Chat with a preset
+  (**Explain**, **Make polite**, **Summarize**, **Translate to English**, or **Reply to this**)
+  while restoring your clipboard afterwards. Configure shortcut and default preset in **Settings →
+  Shortcut**.
+- **Nova Wrapped.** Weekly summary card (**Nova Wrapped** in the menu bar menu or `/wrapped`)
+  showing focus time, top 3 apps, longest focus streak, personality label, copy-as-text export,
+  and an optional one-line AI flourish.
+- **Mood menu bar icon.** Updates the menu bar icon and hover tooltip to show Nova Chat's current
+  mood (**Drifting**, **Milestone**, **Focus**, **Listening**, **Thinking**, **Offline**, **Calm**),
+  with an **Animated tray icon** toggle in **Settings → Appearance**.
+- **Interview Mode preset.** New **Settings → Other** page with a one-click **Interview Mode**
+  button that configures Speech on Mac audio (**Small** model, **Balanced** turn-taking, microphone
+  on), turns off Vision, Activity tracking, Smart Intent, Focus Buddy, and Morning Brief, sets
+  **Fixed** layout, and enables **Hide from Screen Sharing** while leaving **Instructions** and
+  **Sources** untouched.
+
 ## [1.5.1] — Focus Buddy
 
 ### Added
