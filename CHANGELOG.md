@@ -4,6 +4,13 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.7.1] — Hide Tray Icon
+
+### Added
+
+- **Hide tray icon (opt-in, off by default).** Added a **Hide tray icon** checkbox on **Settings → Appearance**. When enabled and a **Show/Hide** shortcut is set, closing Settings hides the menu bar icon (at startup the icon is always shown until Settings is closed again). A warning appears if no **Show/Hide** shortcut is set, keeping the menu bar icon visible.
+- **Chat window right-click menu.** While the menu bar icon is hidden, right-clicking the chat window opens a menu with **Settings…** and **Quit Nova Chat** (when off, right-click behavior is unchanged).
+
 ## [1.7.0] — Companion Achievements, Quiz Me, Source Librarian, Read Replies Aloud & Live Captions
 
 ### Added
