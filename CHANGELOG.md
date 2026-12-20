@@ -4,6 +4,15 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.7.2] — UI/UX & Accessibility Redesign
+
+### Changed
+
+- **Unified dark palette & contrast.** Updated non-chat windows, cards, borders, and controls to a consistent purple-dark palette (`NovaTheme` / `Palette`) with WCAG-checked text and control boundary contrast.
+- **Left-hand Settings navigation.** Replaced the wrapped Settings tab row with an accessible left-hand navigation list supporting Up/Down/Home/End keys, a 2px focus ring, clear selection cues, and post-interaction field validation.
+- **Accessible chat composer & toolbar.** Grouped the Vision, Microphone, and Send buttons into a single-tab-stop toolbar with Left/Right arrow navigation, added shape cues alongside colours for active states, improved input border contrast, and added VoiceOver live-region announcements when listening starts or stops.
+- **Safer confirmations & persistent toasts.** Updated Delete confirmations to focus **Keep** by default (with **Delete** styled destructively), made Achievement and Focus toasts persistent with an explicit **Close** button, suppressed toasts while modal dialogs are open, and converted fixed row heights to flexible minimum heights for text scaling.
+
 ## [1.7.1] — Hide Tray Icon
 
 ### Added
