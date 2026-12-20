@@ -4,6 +4,13 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.6.1] — Conversation Mode
+
+### Changed
+
+- **Conversation Mode preset.** Renamed the one-click preset on **Settings → Other** from
+  **Interview Mode** to **Conversation Mode** (same behavior, updated button label and description).
+
 ## [1.6.0] — Morning Brief, Meeting Notes, Quick Ask & Interview Mode
 
 ### Added
