@@ -4,6 +4,37 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.7.0] — Companion Achievements, Quiz Me, Source Librarian, Read Replies Aloud & Live Captions
+
+### Added
+
+- **Companion Achievements.** Twelve on-device milestone badges with a one-time first-launch
+  history backfill summary card, sequential non-focus-stealing unlock toasts (hidden from screen
+  sharing), a twelve-badge section on **Nova Wrapped**, and a **Show achievements** toggle in
+  **Settings → Other** (on by default; badges still record silently when off).
+- **Quiz Me.** Generate flashcards from reference sources or any chat reply (`/quiz`), save selected
+  cards locally, and review due cards daily with SM-2 spaced repetition (**Again**, **Hard**,
+  **Good**, **Easy**), a **Quiz: N due** menu bar item, and an optional launch reminder.
+- **Source Librarian.** Automatically splits large reference sources into passages and ranks the
+  most relevant ones per message instead of truncating at 12,000 characters, with a configurable
+  **Source budget** slider (`12,000`–`48,000` characters) in **Settings → Instructions**.
+- **Read Replies Aloud.** Speaks finished replies using your Mac's built-in voice (on-device), with
+  voice and speed controls in **Settings → Voice**, a menu bar toggle, a customizable stop
+  shortcut (**⌃⌥S**), and self-speech suppression while listening to Mac audio.
+- **Live Captions.** Optional floating click-through caption bar (hidden from screen sharing)
+  showing up to three lines of live recognized speech while listening, with optional single-line
+  translation in **Settings → Input**.
+- **Speech processing (GPU / CPU).** Choose in **Settings → Other** whether on-device speech
+  recognition runs on Apple Metal (**GPU**, recommended) or strictly on **CPU**.
+
+### Changed
+
+- **Speech speed and accuracy.** Faster speech decoding and improved multilingual detection accuracy.
+- **Conversation Mode preset.** Updated for live job interviews to also turn off **Read replies
+  aloud**, **Live captions**, **Show achievements**, and **Animated tray icon** alongside
+  **Vision**, **Activity tracking**, **Smart Intent**, **Focus Buddy**, and **Morning Brief**
+  (every turned-off feature can be switched back on individually in Settings).
+
 ## [1.6.1] — Conversation Mode
 
 ### Changed
