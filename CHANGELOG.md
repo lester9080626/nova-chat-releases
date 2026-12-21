@@ -4,6 +4,14 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.7.3] — Speech Reliability & Noise-Gate Fixes
+
+### Fixed
+
+- **Apple Silicon Metal warmup.** Enabled the best-effort GPU shader warmup on Apple Silicon Macs when GPU speech processing is active so the first spoken phrase runs at warm GPU speed.
+- **Quieter silence & trailing words.** Raised the noise-gate floor so room noise is not amplified before voice detection, and preserved short trailing words spoken right after a 12-second continuous-speech split.
+- **Preserve dictation on recovery & mic-off.** Kept accumulated Speech Only dictation across audio device-switch or capture-error recovery, flushed pending Speech-mode turns when turning off the microphone, removed accidental sending of typed drafts, and handled finalization errors cleanly when stopping the listener.
+
 ## [1.7.2] — UI/UX & Accessibility Redesign
 
 ### Changed
