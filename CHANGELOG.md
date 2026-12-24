@@ -4,6 +4,18 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.7.4] — Better Chat Grounding, Context-Aware Sources & Per-Model File Access
+
+### Added
+
+- **Per-model uploaded-file access.** Added toggles in Settings so you can choose whether the base model and each individual chain model read uploaded reference files.
+
+### Changed
+
+- **Shared, context-budgeted chat requests.** Unified Windows and macOS chat request assembly to enforce clean user/assistant turn alternation, trim oldest turn pairs to fit the active context window, and give chain models a compact recent-history slice with a clearer handoff format.
+- **Smarter source retrieval & conversation grounding.** Combined the latest message with lower-weighted recent conversation context when ranking uploaded file passages, skipped attaching unrelated passages when nothing matches in chat, and added conversation-grounding guidance so replies stay focused on your latest message.
+- **Cleaner live-speech context.** Kept only non-dispatched background speech in the live-speech context block so already-sent spoken turns are no longer duplicated in the system prompt.
+
 ## [1.7.3] — Speech Reliability & Noise-Gate Fixes
 
 ### Fixed
