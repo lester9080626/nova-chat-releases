@@ -4,6 +4,13 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.9.4] — About Settings Page & VLT Ownership
+
+### Added
+
+- **Settings → About page.** Added a new **About** tab in Settings (available in every App Mode) with a cosmic hero header, feature highlights, application/platform/runtime details, open-source acknowledgements, and **Copy system info** / **Open data folder** actions.
+- **VLT ownership & app metadata.** Displays **Owned by VLT** and copyright details in Settings → About and in the macOS application bundle metadata.
+
 ## [1.9.3] — Public Release Repository Update
 
 ### Changed
