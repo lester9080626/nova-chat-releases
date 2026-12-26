@@ -4,6 +4,12 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.9.3] — Public Release Repository Update
+
+### Changed
+
+- **Updated in-app updater repository.** Pointed the macOS update checker (`UpdateChecker`) and release workflows to the renamed public repository `lester9080626/nova-chat-mac-releases`.
+
 ## [1.9.2] — Constellation Card Launch Screen
 
 ### Added

@@ -5,7 +5,7 @@ along while a video or call plays. Its replies come from a model running on your
 chats stay on your Mac, it works offline, and you don't need an account. If you'd rather use a
 cloud model, any OpenAI-compatible service plugs in.
 
-**[⬇ Download Nova Chat for Apple silicon Macs](https://github.com/lester9080626/nova-chat-releases/releases/latest)**
+**[⬇ Download Nova Chat for Apple silicon Macs](https://github.com/lester9080626/nova-chat-mac-releases/releases/latest)**
 
 ## Highlights
 
@@ -43,8 +43,8 @@ cloud model, any OpenAI-compatible service plugs in.
 ## Installing
 
 1. Download `NovaChat-<version>-arm64.dmg` from the
-   [latest release](https://github.com/lester9080626/nova-chat-releases/releases/latest), or any
-   version from the [Releases](https://github.com/lester9080626/nova-chat-releases/releases) page.
+   [latest release](https://github.com/lester9080626/nova-chat-mac-releases/releases/latest), or any
+   version from the [Releases](https://github.com/lester9080626/nova-chat-mac-releases/releases) page.
    The `arm64` disk image is the one for Apple silicon Macs, such as the MacBook Air (M1, 2020) on
    macOS 15 Sequoia.
 2. Open it and drag **Nova Chat** onto **Applications**.
