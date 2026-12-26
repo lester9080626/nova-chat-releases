@@ -4,6 +4,14 @@ All notable changes to Nova Chat are documented here, newest version first.
 
 ## [Unreleased]
 
+## [1.9.2] — Constellation Card Launch Screen
+
+### Added
+
+- **Constellation Card Launch Screen.** Added a frameless, centered floating cosmic launch screen (`360 × 400` logical px) matching Nova Chat's dark cosmic palette.
+- **3-Phase Star Assembly & Loading Sequence.** Features a multi-depth twinkling starfield, swirling luminous star particles with curved motion trails that assemble the Nova AI icon and peak with a 4-point star flare, a smooth cyan-to-violet-to-pink circular progress ring (`0% → 100%`) tied to real startup milestones, and a gentle fade handoff into the Mode Picker or Chat window.
+- **Skip & Accessibility.** Supports clicking or pressing `Esc` to skip immediately, and respects macOS Reduce Motion and Increase Contrast preferences with a clean, static fade and progress ring.
+
 ## [1.7.4] — Better Chat Grounding, Context-Aware Sources & Per-Model File Access
 
 ### Added
