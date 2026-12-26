@@ -7,6 +7,12 @@ cloud model, any OpenAI-compatible service plugs in.
 
 **[⬇ Download Nova Chat for Apple silicon Macs](https://github.com/lester9080626/nova-chat-mac-releases/releases/latest)**
 
+> ### 📖 Complete User Documentation (v1.9.4)
+> Looking for a clear, non-technical, step-by-step guide to **every feature and all 11 App Modes** on macOS?  
+> **[Read the Full macOS User Guide →](docs/README.md)**
+>
+> **Quick Jumps:** [Getting Started](docs/getting-started.md) · [Everyday Basics](docs/everyday-basics.md) · [All 11 App Modes](docs/modes/README.md) · [Shortcuts & Commands](docs/shortcuts-and-commands.md) · [Settings Reference](docs/settings-reference.md) · [Privacy & Data](docs/privacy-and-data.md) · [Troubleshooting & FAQ](docs/troubleshooting-and-faq.md)
+
 ## Highlights
 
 - **Private by default.** Replies come from [llama.cpp](https://github.com/ggml-org/llama.cpp)
